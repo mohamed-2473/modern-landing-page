@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luna Creative Studio - Digital Art & Design</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="animated-bg"></div>
+  <div class="particles" id="particles"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="logo">🌙 Luna Studio</div>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Services</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Portfolio</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Luna Creative Studio</h1>
+      <p class="hero-subtitle">Digital Art & Visual Design</p>
+      <p class="hero-description">
+        Transforming imagination into stunning digital masterpieces. Specializing in concept art,
+        digital illustrations, UI/UX design, and immersive visual experiences that captivate
+        and inspire audiences worldwide.
+      </p>
+      <div class="cta-buttons">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-palette"></i>
+          View Portfolio
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fas fa-envelope"></i>
+          Start Project
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Studio</h2>
+    <div class="about-content">
+      <div class="about-image">
+        <div class="profile-card">
+          <h3>Studio Info</h3>
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>New York, USA</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <span>hello@lunastudio.com</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <span>+1 (555) 123-4567</span>
+            </div>
+            <div class="contact-item">
+              <i class="fab fa-instagram"></i>
+              <a href="#" style="color: var(--accent);">@lunacreative</a>
+            </div>
+            <div class="contact-item">
+              <i class="fab fa-dribbble"></i>
+              <a href="#" style="color: var(--accent);">Dribbble</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <h3>Creative Vision</h3>
+        <p>
+          Luna Creative Studio is a boutique digital art and design agency founded on the belief that
+          extraordinary visuals have the power to transform brands and captivate audiences. We blend
+          artistic passion with cutting-edge technology to create unforgettable digital experiences.
+        </p>
+        <h3>Our Mission</h3>
+        <p>
+          <strong>Established in 2019</strong><br>
+          Based in the heart of New York's creative district<br>
+          Award-winning studio with 50+ successful projects
+        </p>
+        <p>
+          Our team of passionate artists and designers specializes in concept art, digital illustrations,
+          brand identity design, and immersive UI/UX experiences. We work with startups, established brands,
+          and creative agencies to bring their wildest ideas to life.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="skills" class="section">
+    <h2 class="section-title">Our Services</h2>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h3><i class="fas fa-paint-brush"></i> Digital Art & Illustration</h3>
+        <div class="skill-list">
+          <span class="skill-tag">Concept Art</span>
+          <span class="skill-tag">Character Design</span>
+          <span class="skill-tag">Digital Painting</span>
+          <span class="skill-tag">Fantasy Art</span>
+          <span class="skill-tag">Sci-Fi Illustrations</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3><i class="fas fa-laptop-code"></i> UI/UX Design</h3>
+        <div class="skill-list">
+          <span class="skill-tag">Web Design</span>
+          <span class="skill-tag">Mobile Apps</span>
+          <span class="skill-tag">User Experience</span>
+          <span class="skill-tag">Prototyping</span>
+          <span class="skill-tag">Interactive Design</span>
+          <span class="skill-tag">Wireframing</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3><i class="fas fa-cube"></i> 3D Art & Animation</h3>
+        <div class="skill-list">
+          <span class="skill-tag">3D Modeling</span>
+          <span class="skill-tag">Animation</span>
+          <span class="skill-tag">Blender</span>
+          <span class="skill-tag">Cinema 4D</span>
+          <span class="skill-tag">Motion Graphics</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3><i class="fas fa-trademark"></i> Brand Identity</h3>
+        <div class="skill-list">
+          <span class="skill-tag">Logo Design</span>
+          <span class="skill-tag">Brand Guidelines</span>
+          <span class="skill-tag">Visual Identity</span>
+          <span class="skill-tag">Typography</span>
+          <span class="skill-tag">Color Theory</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section">
+    <h2 class="section-title">Studio Journey</h2>
+    <div class="experience-timeline">
+      <div class="experience-item">
+        <div class="experience-date">2023 - Present</div>
+        <div class="experience-title">Senior Creative Director</div>
+        <div class="experience-company">Luna Creative Studio</div>
+        <p>Leading a team of talented artists in creating groundbreaking digital art for major entertainment and tech companies. Specializing in concept art for video games and animated films.</p>
+        <ul style="margin-top: 1rem; color: var(--text-secondary);">
+          <li>Directed art for 3 AAA video game titles</li>
+          <li>Created visual identities for 25+ tech startups</li>
+          <li>Won 'Digital Artist of the Year' award (2023)</li>
+        </ul>
+      </div>
+      <div class="experience-item">
+        <div class="experience-date">2019 - 2023</div>
+        <div class="experience-title">Freelance Digital Artist</div>
+        <div class="experience-company">Various Clients</div>
+        <p>Worked with international clients on diverse projects ranging from book illustrations to mobile app designs. Built a strong reputation in the digital art community.</p>
+        <ul style="margin-top: 1rem; color: var(--text-secondary);">
+          <li>Completed 100+ freelance projects</li>
+          <li>Collaborated with Netflix on animated series concepts</li>
+          <li>Featured artist on ArtStation's homepage</li>
+        </ul>
+      </div>
+      <div class="experience-item">
+        <div class="experience-date">2017 - 2019</div>
+        <div class="experience-title">Junior UI/UX Designer</div>
+        <div class="experience-company">TechVision Agency</div>
+        <p>Started career designing user interfaces for mobile applications and websites. Learned the fundamentals of user-centered design and creative problem-solving.</p>
+        <ul style="margin-top: 1rem; color: var(--text-secondary);">
+          <li>Designed interfaces for 20+ mobile apps</li>
+          <li>Improved user engagement by 40% through redesigns</li>
+          <li>Mentored 5+ junior designers</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Featured Works</h2>
+    <div class="filter-buttons">
+      <button class="filter-btn active" onclick="filterProjects('All')">All</button>
+      <button class="filter-btn" onclick="filterProjects('Digital Art')">Digital Art</button>
+      <button class="filter-btn" onclick="filterProjects('UI/UX')">UI/UX</button>
+      <button class="filter-btn" onclick="filterProjects('3D Art')">3D Art</button>
+      <button class="filter-btn" onclick="filterProjects('Branding')">Branding</button>
+    </div>
+    <div class="projects-grid" id="projectsGrid">
+      <!-- Projects will be loaded here by JavaScript -->
+    </div>
+    <div style="text-align: center; margin-top: 3rem;">
+      <a href="#contact" class="btn btn-outline">
+        <i class="fas fa-rocket"></i>
+        Start Your Project
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Let's Create Together</h2>
+    <div class="about-content">
+      <div class="about-image">
+        <div class="profile-card">
+          <h3>Get In Touch</h3>
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <span>hello@lunastudio.com</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <span>+1 (555) 123-4567</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>123 Creative Ave, NYC</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <span>Mon-Fri: 9AM-6PM EST</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <h3>Ready to Bring Your Vision to Life?</h3>
+        <p>
+          Whether you're looking to create stunning concept art, develop a unique brand identity,
+          or design an immersive digital experience, Luna Creative Studio is here to transform
+          your ideas into visual masterpieces.
+        </p>
+        <h3>What We Offer</h3>
+        <p>
+          ✨ <strong>Free Consultation:</strong> Let's discuss your project goals<br>
+          🎨 <strong>Custom Solutions:</strong> Tailored to your unique needs<br>
+          ⚡ <strong>Fast Turnaround:</strong> Quality work delivered on time<br>
+          🏆 <strong>Award-Winning Quality:</strong> Excellence in every pixel
+        </p>
+        <div class="cta-buttons" style="justify-content: flex-start; margin-top: 2rem;">
+          <a href="mailto:hello@lunastudio.com" class="btn btn-primary">
+            <i class="fas fa-envelope"></i>
+            Send Message
+          </a>
+          <a href="tel:+15551234567" class="btn btn-outline">
+            <i class="fas fa-phone"></i>
+            Call Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>🌙 Luna Creative Studio</h3>
+        <p>
+          Transforming imagination into stunning digital masterpieces.
+          We create art that inspires, designs that captivate, and experiences that last forever.
+        </p>
+        <div class="social-links" style="margin-top: 1.5rem;">
+          <a href="#" class="social-link" title="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="#" class="social-link" title="Dribbble">
+            <i class="fab fa-dribbble"></i>
+          </a>
+          <a href="#" class="social-link" title="Behance">
+            <i class="fab fa-behance"></i>
+          </a>
+          <a href="#" class="social-link" title="ArtStation">
+            <i class="fab fa-artstation"></i>
+          </a>
+          <a href="#" class="social-link" title="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>Services</h3>
+        <ul class="footer-links">
+          <li><a href="#skills">Digital Art & Illustration</a></li>
+          <li><a href="#skills">UI/UX Design</a></li>
+          <li><a href="#skills">3D Art & Animation</a></li>
+          <li><a href="#skills">Brand Identity</a></li>
+          <li><a href="#skills">Concept Art</a></li>
+          <li><a href="#skills">Motion Graphics</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Company</h3>
+        <ul class="footer-links">
+          <li><a href="#about">About Studio</a></li>
+          <li><a href="#experience">Our Story</a></li>
+          <li><a href="#projects">Portfolio</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Get In Touch</h3>
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:hello@lunastudio.com">hello@lunastudio.com</a>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+15551234567">+1 (555) 123-4567</a>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>123 Creative Ave<br>New York, NY 10001</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2024 Luna Creative Studio. All rights reserved. | Privacy Policy | Terms of Service</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
